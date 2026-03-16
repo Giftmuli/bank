@@ -29,7 +29,7 @@ if (!isset($_SESSION['username'])) {
         $fullname = htmlspecialchars($_POST['fullname'], ENT_QUOTES);
         $usertype = "user";
         $sql = "INSERT INTO users(username,password,fullname,usertype) VALUES('$username','$password','$fullname','$usertype')";
-        $result = mysqli_query($con, $sql);
+        $result = mysqli_query($dbcon, $sql);
         if ($result) {
             echo "<div class='alert alert-success'>User saved successfully</div>";
         } else {
