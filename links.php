@@ -8,5 +8,11 @@ include 'dbcon.php';
 <a href="users.php">Users</a>
 <a href="customers.php">Customers</a>
 <a href="accounts.php">Accounts</a>
-<a href="login.php">Login</a>
 
+<?php
+if (isset($_SESSION['username'])) {
+    echo "<a href='logout.php'>Logout</a>";
+}else {
+    echo "<a href='login.php'>Login</a>";
+}
+?>
